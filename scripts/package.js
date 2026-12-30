@@ -3,12 +3,12 @@
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-// Creates build/undo_send_delay.tar.gz with the files that belong on a server
+// Creates build/mail_undo_send_delay.tar.gz with the files that belong on a server
 const { execFileSync } = require('node:child_process')
 const { cpSync, mkdirSync, rmSync } = require('node:fs')
 const { join } = require('node:path')
 
-const APP = 'undo_send_delay'
+const APP = 'mail_undo_send_delay'
 const FILES = ['appinfo', 'img', 'js', 'lib', 'LICENSE', 'README.md']
 const root = join(__dirname, '..')
 const build = join(root, 'build')

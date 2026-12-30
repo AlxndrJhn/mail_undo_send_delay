@@ -7,10 +7,10 @@ declare(strict_types=1);
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\UndoSendDelay\AppInfo;
+namespace OCA\MailUndoSendDelay\AppInfo;
 
-use OCA\UndoSendDelay\Listener\MailPageListener;
-use OCA\UndoSendDelay\Settings\DelayForm;
+use OCA\MailUndoSendDelay\Listener\MailPageListener;
+use OCA\MailUndoSendDelay\Settings\DelayForm;
 use OCP\AppFramework\App;
 use OCP\AppFramework\Bootstrap\IBootContext;
 use OCP\AppFramework\Bootstrap\IBootstrap;
@@ -18,7 +18,7 @@ use OCP\AppFramework\Bootstrap\IRegistrationContext;
 use OCP\AppFramework\Http\Events\BeforeTemplateRenderedEvent;
 
 class Application extends App implements IBootstrap {
-	public const APP_ID = 'undo_send_delay';
+	public const APP_ID = 'mail_undo_send_delay';
 
 	public function __construct() {
 		parent::__construct(self::APP_ID);

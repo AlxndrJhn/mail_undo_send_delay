@@ -7,10 +7,10 @@ declare(strict_types=1);
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\UndoSendDelay\Settings;
+namespace OCA\MailUndoSendDelay\Settings;
 
-use OCA\UndoSendDelay\AppInfo\Application;
-use OCA\UndoSendDelay\Service\DelayService;
+use OCA\MailUndoSendDelay\AppInfo\Application;
+use OCA\MailUndoSendDelay\Service\DelayService;
 use OCP\IL10N;
 use OCP\Settings\DeclarativeSettingsTypes;
 use OCP\Settings\IDeclarativeSettingsForm;

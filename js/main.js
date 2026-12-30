@@ -27,7 +27,7 @@
 	const TOAST_SINGULAR = 'Message will be sent in %n second'
 	const TOAST_PLURAL = 'Message will be sent in %n seconds'
 
-	const input = document.getElementById('initial-state-undo_send_delay-delay')
+	const input = document.getElementById('initial-state-mail_undo_send_delay-delay')
 	const delay = input ? JSON.parse(atob(input.value)) * 1000 : MAIL_DELAY
 	if (!(delay >= 0) || delay === MAIL_DELAY) {
 		return
@@ -109,7 +109,7 @@
 					}, { once: true })
 				}
 			} catch (error) {
-				console.warn('undo_send_delay: could not change the undo delay', error)
+				console.warn('mail_undo_send_delay: could not change the undo delay', error)
 			}
 		}
 		return originalSend.call(this, body)

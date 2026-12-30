@@ -7,10 +7,10 @@ declare(strict_types=1);
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\UndoSendDelay\Listener;
+namespace OCA\MailUndoSendDelay\Listener;
 
-use OCA\UndoSendDelay\AppInfo\Application;
-use OCA\UndoSendDelay\Service\DelayService;
+use OCA\MailUndoSendDelay\AppInfo\Application;
+use OCA\MailUndoSendDelay\Service\DelayService;
 use OCP\AppFramework\Http\Events\BeforeTemplateRenderedEvent;
 use OCP\AppFramework\Services\IInitialState;
 use OCP\EventDispatcher\Event;
