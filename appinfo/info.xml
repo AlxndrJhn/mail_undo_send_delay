@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!--
+  - SPDX-FileCopyrightText: 2026 Alex
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>undo_send_delay</id>
+	<name>Undo Send Delay</name>
+	<summary>More time to undo sending an email in Mail</summary>
+	<description><![CDATA[Mail gives you 10 seconds to undo sending an email. This app gives you 15 seconds, or another time that you choose in your personal settings: 10, 20 or 30 seconds, or 0 seconds to send immediately without undo.
+
+Requires the Mail app. This is an unofficial add-on. It is not made or supported by the developers of Mail.
+
+It only affects emails sent in the web interface. If an update of Mail is not compatible, sending falls back to the normal 10 seconds.]]></description>
+	<version>0.1.0</version>
+	<licence>agpl</licence>
+	<author>Alex</author>
+	<namespace>UndoSendDelay</namespace>
+	<category>organization</category>
+	<website>https://github.com/AlxndrJhn/undo_send_delay</website>
+	<bugs>https://github.com/AlxndrJhn/undo_send_delay/issues</bugs>
+	<dependencies>
+		<nextcloud min-version="32" max-version="35"/>
+	</dependencies>
+	<settings>
+		<personal-section>OCA\UndoSendDelay\Settings\PersonalSection</personal-section>
+	</settings>
+</info>
