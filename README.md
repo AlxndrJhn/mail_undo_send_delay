@@ -6,7 +6,7 @@
 
 An unofficial add-on for the [Nextcloud Mail](https://github.com/nextcloud/mail) app. Mail gives you 10 seconds to undo sending an email. With this app you have 15 seconds.
 
-Every user can choose another time in **Personal settings → Undo sending emails**: 0 (send immediately, no undo), 10, 15, 20 or 30 seconds. Reload Mail after changing it.
+Every user can choose another time in the [settings](#settings).
 
 It only affects emails sent in the web interface, not in mobile apps or other mail clients.
 
@@ -19,6 +19,18 @@ You need Nextcloud 32 to 35 with the Mail app.
 3. Enable **Undo Send Delay** in the app settings, or run `occ app:enable undo_send_delay`.
 
 Mail itself is not modified, so its updates work as usual. Disable the app to go back to 10 seconds.
+
+## Settings
+
+1. Click your profile picture in the top right corner and open **Settings** (called **Personal settings** in some versions).
+
+   <img src="docs/settings-menu.png" alt="Profile menu of Nextcloud with the entry Settings highlighted" width="345">
+
+2. Choose **Undo sending emails** in the sidebar and select a time.
+
+   <img src="docs/settings.png" alt="Settings page with 0, 10, 15, 20 and 30 seconds to choose from, 15 seconds is selected" width="700">
+
+3. Reload Mail.
 
 ## How it works
 
