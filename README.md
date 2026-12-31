@@ -10,6 +10,8 @@ Every user can choose another time in the [settings](#settings).
 
 It only affects emails sent in the web interface, not in mobile apps or other mail clients.
 
+A setting for this was requested in [nextcloud/mail#14240](https://github.com/nextcloud/mail/issues/14240), but is not planned for Mail itself.
+
 ## Install
 
 You need Nextcloud 32 to 35 with the Mail app.
